@@ -1,21 +1,54 @@
-# Hi, I’m Kishore Nimmala
+<div align="center">
+
+# Kishore Nimmala
 
 **Senior Software Engineer at OpenText · Bengaluru, India**
 
-I build Java services and web interfaces for enterprise document management. I work across the stack, from the controls people use in Documentum D2 Smart View to the REST APIs behind them.
+### Java services. REST APIs. Interfaces that connect them.
 
-## Problems I’ve worked on
+[Explore my projects](#selected-projects) · [Engineering experience](#engineering-experience) · [Currently building](#currently-building)
 
-- **Keeping configuration consistent.** When one server refreshed its cache, another could still serve old settings. I redesigned the refresh flow to propagate changes across D2 instances.
-- **Applying retention policies.** I built the search and selection interface and the REST endpoints that let users apply retention rules to documents.
-- **Managing temporary files.** I replaced Java serialization with JSON for file tracking and added scheduled cleanup based on file age and storage limits.
+</div>
 
-## What I’m building
+---
 
-**Nimora** is my React and TypeScript project for rendering interfaces from JSON schemas. I’m exploring how much of a form’s layout and behavior can live in its schema while keeping the components reusable.
+I build Java services and web interfaces for enterprise document management. My work spans **Documentum D2 Smart View**, REST APIs, configuration consistency, retention workflows, and file lifecycle management.
 
-## Explore my code
+I enjoy working through the full path of a feature: what the user needs, how the interface behaves, and how the service handles state behind it.
 
-[Blog frontend](https://github.com/KishoreNimmala/my-blog) · [Blog backend](https://github.com/KishoreNimmala/my-blog-backend) · [Data structures](https://github.com/KishoreNimmala/DataStructures)
+## Engineering experience
 
-I work mainly with **Java, Spring, REST, JavaScript, React, TypeScript, and Node.js**.
+| Challenge | My contribution |
+| --- | --- |
+| **Consistent configuration across servers** | Redesigned cache refresh propagation across D2 instances to address servers serving stale settings after a refresh. |
+| **Document retention workflows** | Built the search and selection interface and REST endpoints for applying retention policies to documents. |
+| **Temporary file lifecycle** | Replaced Java serialization with JSON for file tracking and added scheduled cleanup based on file age and storage limits. |
+
+## Currently building
+
+### Nimora — interfaces driven by JSON schemas
+
+A React and TypeScript project exploring how a schema can describe a form's layout and behavior while keeping the underlying components reusable.
+
+**Current focus:** schema-driven rendering, reusable UI components, and the boundary between configuration and application logic.
+
+## Selected projects
+
+These public repositories include learning projects and hands-on experiments.
+
+| Project | What to explore | Technologies |
+| --- | --- | --- |
+| [Explore California](https://github.com/KishoreNimmala/explorecali) | A Java service using Spring's web and persistence stack | Java, Spring Boot, Spring Data JPA, H2 |
+| [Blog frontend](https://github.com/KishoreNimmala/my-blog) | A React application with client-side routing | React, JavaScript, React Router |
+| [Blog backend](https://github.com/KishoreNimmala/my-blog-backend) | The server-side companion to the blog frontend | Node.js, Express |
+| [Data structures](https://github.com/KishoreNimmala/DataStructures) | Java implementations and problem-solving practice | Java |
+
+## Tools I work with
+
+**Backend:** Java · Spring · REST APIs · Node.js · Express  
+**Frontend:** JavaScript · TypeScript · React  
+**Enterprise platform:** Documentum · D2 Smart View
+
+---
+
+[Browse all repositories →](https://github.com/KishoreNimmala?tab=repositories)
